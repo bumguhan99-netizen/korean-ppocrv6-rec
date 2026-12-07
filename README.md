@@ -1,5 +1,7 @@
 # General-Purpose Korean PP-OCRv6 Recognizers (`korean-ppocrv6-small-rec` & `korean-ppocrv6-tiny-rec` · v1.0)
 
+[![Small 30d](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FBeeam9%2Fkorean-ppocrv6-small-rec&query=%24.downloads&label=small%20(30d)&color=ffd21e&logo=huggingface)](https://huggingface.co/Beeam9/korean-ppocrv6-small-rec) [![Small Total](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FBeeam9%2Fkorean-ppocrv6-small-rec%3Fexpand%5B%5D%3DdownloadsAllTime&query=%24.downloadsAllTime&label=small%20(Total)&color=blue&logo=huggingface)](https://huggingface.co/Beeam9/korean-ppocrv6-small-rec) [![Tiny 30d](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FBeeam9%2Fkorean-ppocrv6-tiny-rec&query=%24.downloads&label=tiny%20(30d)&color=ffd21e&logo=huggingface)](https://huggingface.co/Beeam9/korean-ppocrv6-tiny-rec) [![Tiny Total](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FBeeam9%2Fkorean-ppocrv6-tiny-rec%3Fexpand%5B%5D%3DdownloadsAllTime&query=%24.downloadsAllTime&label=tiny%20(Total)&color=blue&logo=huggingface)](https://huggingface.co/Beeam9/korean-ppocrv6-tiny-rec) [![License](https://img.shields.io/badge/License-Apache_2.0-green.svg)](https://www.apache.org/licenses/LICENSE-2.0)
+
 [English](#english) | [한국어](#한국어)
 
 ---
